@@ -14,3 +14,6 @@ Just edit the generated files in "plugins/Revenge" directory to suit your needs.
 
 # Commands
 None
+
+# Support
+* PvPManager
