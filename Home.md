@@ -21,4 +21,4 @@ Just edit the generated files in `"plugins/Revenge"` directory to suit your need
 Java 7 or 8 and a spigot server (the difficulty of your server needs to be not set to Peaceful).
 
 # Javadocs
-https://roytreo28.github.io/Revenge/
+https://royalphax.github.io/Revenge/
