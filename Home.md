@@ -1,4 +1,4 @@
-Revenge is a light weight plugin which allows animals (or pacific mobs in general), to attack you when you have them too bothered. The file configuration allows you to change the mob aggro rate (in percent), the mob damage impact rate (half-heart), the custom death message and many other awesome things !
+Revenge is a light weight plugin that allows animals to attack you when you have them too bothered. They can finally take revenge on the players that have abused them over the years. The file configuration allows you to change the animal aggro rate (in percent), the animal damage impact rate (half-heart), the custom death message and many other awesome things !
 
 # Tutorials
 [![](http://img.youtube.com/vi/8JeyQ5nyNTg/0.jpg)](http://www.youtube.com/watch?v=8JeyQ5nyNTg)
