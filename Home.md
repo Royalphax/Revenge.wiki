@@ -2,6 +2,7 @@ Revenge is a light weight plugin which allows animals (or pacific mobs in genera
 
 # Tutorials
 [![](http://img.youtube.com/vi/8JeyQ5nyNTg/0.jpg)](http://www.youtube.com/watch?v=8JeyQ5nyNTg)
+[![](http://img.youtube.com/vi/nNdMGTl4WTI/0.jpg)](http://www.youtube.com/watch?v=nNdMGTl4WTI)
 
 # Setup
 * Download the plugin
@@ -17,7 +18,7 @@ Just edit the generated files in `"plugins/Revenge"` directory to suit your need
 * `/rev reload` ➽ Reload revenge's config.
 
 # Requirements
-Java 7 or 8 and a spigot server: version 1.7 to 1.11. (The difficulty of your server needs to be not set to Peaceful)
+Java 7 or 8 and a spigot server (the difficulty of your server needs to be not set to Peaceful).
 
 # Javadocs
 https://roytreo28.github.io/Revenge/
